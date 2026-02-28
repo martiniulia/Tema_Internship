@@ -1,0 +1,14 @@
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\SieMarket.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\SieMarket.AssemblyInfoInputs.cache
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\SieMarket.AssemblyInfo.cs
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\SieMarket.csproj.CoreCompileInputs.cache
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\bin\Debug\net8.0\SieMarket.exe
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\bin\Debug\net8.0\SieMarket.deps.json
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\bin\Debug\net8.0\SieMarket.runtimeconfig.json
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\bin\Debug\net8.0\SieMarket.dll
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\bin\Debug\net8.0\SieMarket.pdb
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\SieMarket.dll
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\refint\SieMarket.dll
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\SieMarket.pdb
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\SieMarket.genruntimeconfig.cache
+C:\Users\Maria\Desktop\Tema_Internship\Problem2\SieMarket\obj\Debug\net8.0\ref\SieMarket.dll

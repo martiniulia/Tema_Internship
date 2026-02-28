@@ -1,0 +1,127 @@
+@startuml Problem 1 Class Diagram
+
+' Enums
+enum BeverageType {
+Espresso
+Latte
+Cappuccino
+}
+
+enum Size {
+Small
+Medium
+Large
+}
+
+enum ExtraType {
+Espresso_Shot
+Vanilla_Syrup
+Caramel_Syrup
+Whipped_Cream
+}
+
+enum MembershipType{
+Regular
+Gold
+}
+
+enum OrderStatus {
+Pending
+InProgress
+Completed
+Cancelled
+}
+
+' Main Classes
+
+class CoffeeShop {
+- shopId: int
+- name: String
+- location: String
+- baristas: List<Barista>
++ addBarista(barista: Barista): void
++ removeBarista(barista: Barista): void
++ getBaristas(): List<Barista>
++ processOrder(order: Order): void
++ assignBaristaToOrder(order: Order): void
+}
+
+class Customer {
+- customerId: int
+- name: String
+- email: String
+- loyaltyPoints: int
+- membershipType: MembershipType
++ getPointsMultiplier(): int
++ calculatePointsForAmount(amount: double) : int
++ earnPoints(points: int): void
++ redeemPoints(points: int): void
++ placeOrder(order: Order): void
++ getLoyaltyPoints(): int
+}
+
+class Order {
+- orderId: int
+- customer: Customer
+- barista: Barista
+- orderTimestamp: DateTime
+- totalPrice: double
+- itemsOrdered: List<OrderItem>
+- isPaid: Boolean
+- status: OrderStatus
++ markAsPaid(): void
++ calculateTotal(): double
++ calculatePointsEarned(): int
++ getOrderDetails(): String
++ setPreparedBy(barista: Barista): void
++ getPreparedBy(): Barista
++ getOrderedBy(): Customer
++ setStatus(status: OrderStatus): void
++ getStatus(): OrderStatus
+}
+
+class Beverage {
+- beverageType: BeverageType
+- size: Size
+- basePrice: double
++ getPrice(): double
++ getType(): BeverageType
++ getSize(): Size
+}
+
+class ExtraItem {
+- extraType: ExtraType
+- additionalCost: double
++ getAdditionalCost(): double
++ getType(): ExtraType
+}
+
+class OrderItem {
+- beverage: Beverage
+- extras: List<ExtraItem>
++ itemTotal(): double
++ addExtra(extra: ExtraItem): void
++ removeExtra(extra: ExtraItem): void
++ getExtras(): List<ExtraItem>
+}
+
+class Barista {
+- baristaId: int
+- name: String
+- email: String
+- assignedOrders: List<Order>
++ prepareOrder(order: Order): void
++ getAssignedOrders(): List<Order>
++ addOrder(order: Order) : void
+}
+
+' Relationships
+
+CoffeeShop "1" o-- "1..*" Barista : employs >
+CoffeeShop "1" -- "0..*" Order : receives >
+Customer "1" -- "0..*" Order : places >
+Order "1" *-- "1..*" OrderItem : contains >
+Order "0..*" -- "0..1" Barista : prepared by >
+OrderItem "1" *-- "1" Beverage : orders >
+OrderItem "1" *-- "0..*" ExtraItem : customized with >
+@enduml

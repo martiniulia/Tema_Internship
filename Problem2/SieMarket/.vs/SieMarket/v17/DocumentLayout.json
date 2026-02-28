@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\interface\\isiemarketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:interface\\isiemarketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\tests\\siemarkettests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:tests\\siemarkettests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\logic\\siemarketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:logic\\siemarketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|c:\\users\\maria\\desktop\\tema_internship\\problem2\\siemarket\\siemarket.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A5204CBE-8F98-4527-B917-BACDC64630DA}|SieMarket.csproj|solutionrelative:siemarket.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:49:21.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA7wAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:49:29.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SieMarketTests.cs",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Tests\\SieMarketTests.cs",
+              "RelativeDocumentMoniker": "Tests\\SieMarketTests.cs",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Tests\\SieMarketTests.cs",
+              "RelativeToolTip": "Tests\\SieMarketTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:49:37.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:13:31.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:49:13.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SieMarketService.cs",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Logic\\SieMarketService.cs",
+              "RelativeDocumentMoniker": "Logic\\SieMarketService.cs",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Logic\\SieMarketService.cs",
+              "RelativeToolTip": "Logic\\SieMarketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:41:47.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ISieMarketService.cs",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Interface\\ISieMarketService.cs",
+              "RelativeDocumentMoniker": "Interface\\ISieMarketService.cs",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\Interface\\ISieMarketService.cs",
+              "RelativeToolTip": "Interface\\ISieMarketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:41:43.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SieMarket",
+              "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\SieMarket.csproj",
+              "RelativeDocumentMoniker": "SieMarket.csproj",
+              "ToolTip": "C:\\Users\\Maria\\Desktop\\Tema_Internship\\Problem2\\SieMarket\\SieMarket.csproj",
+              "RelativeToolTip": "SieMarket.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-28T17:29:21.97Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

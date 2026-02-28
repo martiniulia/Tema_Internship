@@ -1,0 +1,54 @@
+erDiagram
+    COFFEESHOP ||--o{ BARISTA : employs
+    COFFEESHOP ||--o{ ORDER : receives
+    CUSTOMER ||--o{ ORDER : places
+    BARISTA ||--o{ ORDER : prepares
+    ORDER ||--|{ ORDERITEM : contains
+    ORDERITEM ||--o{ ORDERITEMEXTRA : "customized with"
+
+    COFFEESHOP {
+        int shopId PK
+        varchar name
+        varchar location
+    }
+
+    CUSTOMER {
+        int customerId PK
+        varchar name
+        varchar email UK
+        int loyaltyPoints
+        enum membershipType "Regular or Gold"
+    }
+
+    BARISTA {
+        int baristaId PK
+        varchar name
+        varchar email UK
+        int shopId FK
+    }
+
+    ORDER {
+        int orderId PK
+        int customerId FK
+        int baristaId FK "nullable"
+        int shopId FK
+        datetime orderTimestamp
+        decimal totalPrice
+        boolean isPaid
+        enum status "Pending, InProgress, Completed, Cancelled"
+    }
+
+    ORDERITEM {
+        int orderItemId PK
+        int orderId FK
+        enum beverageType "Espresso, Latte, Cappuccino"
+        enum size "Small, Medium, Large"
+        decimal basePrice
+    }
+
+    ORDERITEMEXTRA {
+        int orderItemExtraId PK
+        int orderItemId FK
+        enum extraType "Espresso_Shot, Vanilla_Syrup, Caramel_Syrup, Whipped_Cream"
+        decimal additionalCost
+    }
